@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:clinicaltrials.gov)",
+      "WebSearch",
+      "Bash(mkdir:*)",
+      "Bash(uv sync:*)",
+      "Bash(uv run update-clinical-trials:*)",
+      "Read(//d/data/ctgov/**)",
+      "Read(//mnt/d/data/ctgov/**)",
+      "Bash(curl:*)",
+      "Bash(sh)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\")",
+      "Bash(test:*)",
+      "Bash(echo:*)",
+      "Bash(uv run:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
